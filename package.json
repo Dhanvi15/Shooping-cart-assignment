@@ -1,0 +1,29 @@
+{
+  "name": "adaptive-ecommerce-cart-engine",
+  "version": "1.0.0",
+  "description": "Multi-tenant shopping cart backend with dynamic promotional campaign engine",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "ecommerce",
+    "cart",
+    "express",
+    "mongodb",
+    "multi-tenant"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "joi": "^17.13.3",
+    "mongoose": "^8.9.5",
+    "morgan": "^1.10.0"
+  }
+}
